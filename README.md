@@ -31,6 +31,8 @@ example.
 
 ## News
 
+- **2026-12-24**: Expanded the [License](#license) section to clarify how the DINOv3 License applies to the model weights.
+- **2026-12-21**: Open-sourced [GNM-Live](https://github.com/LinzhouLi/GNM-Live), a real-time face tracker built on Google's parametric GNM head model.
 - **2026-11-03**: Hugging Face Demo released.
 - **2026-10-27**: Model weights and training data (Ava256) released on Hugging Face.
 - **2026-08-12**: Inference and fitting code with pretrained models released.
@@ -175,3 +177,20 @@ If you find this work useful, please consider citing:
   year    = {2026}
 }
 ```
+
+## License
+
+The original RealDenseFace code is released under the [MIT License](LICENSE).
+The following terms apply to the files under `weights/`.
+
+- **`flame2023.pkl`** is subject to the FLAME license for the version you download.
+  Obtain it separately from the [official FLAME website](https://flame.is.tue.mpg.de/).
+- **`vits.pth` and `vitb.pth`** are distributed under the
+  [DINOv3 License](https://github.com/facebookresearch/dinov3/blob/main/LICENSE.md).
+  Their encoders were fine-tuned from pretrained DINOv3 ViT-S+ and ViT-B weights, respectively.
+- **`face_box.pth`** is derived from [FaceBoxesV2](https://github.com/jhb86253817/FaceBoxesV2)
+  and retains the [upstream MIT License](https://github.com/jhb86253817/FaceBoxesV2/blob/master/LICENSE).
+- **`flame_assets.npz`** contains UV data from [SMIRK](https://github.com/georgeretsi/smirk)
+  under [SMIRK's MIT License](https://github.com/georgeretsi/smirk/blob/main/LICENSE).
+  All other data in this file was created for RealDenseFace and is released under
+  the [MIT License](LICENSE).
